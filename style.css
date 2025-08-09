@@ -1,0 +1,36 @@
+body{
+    background-color: #CD5D5D;
+}
+span{
+    color: yellow;
+}
+.qq{
+    color: white;
+    font-size: 64px;
+    text-align: center;
+}
+header{
+    font-weight: 900;
+    justify-content:space-around ;
+    align-items: center;
+    display: flex;
+}
+.pp{
+    background-color: black;
+     width: 300px;
+    height: 140px;
+}
+.mm{
+    color: #fff;
+    text-align: center;
+background-color: black;
+width: 300px;
+height: 300px;
+}
+main{
+    margin-left: 190px;
+    gap: 120px
+    ;
+    flex-wrap: wrap;
+    display: flex;
+}
